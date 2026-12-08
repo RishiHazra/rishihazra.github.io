@@ -1,134 +1,112 @@
 - title: Education
   type: time_table
   contents:
-    - title: Ph.D. in Computer Science
-      institution: Örebro University & WASP, Sweden
-      year: 2021 – 2025
-      description:
-        - "Thesis: Neurosymbolic decision-making with LLMs."
-        - "Supervisors: Luc De Raedt, Pedro Zuidberg Dos Martires."
-        - "Fully funded by WASP (Wallenberg AI, Autonomous Systems & Software Program), Sweden's largest research program."
-
-    - title: M.Tech in Artificial Intelligence
-      institution: Indian Institute of Science, Bangalore
-      year: 2017 – 2019
-      description:
-        - "Thesis: Active learning in sequence tagging."
-        - "GPA: 8.10/10. Supervisor: Ambedkar Dukkipati."
-
-    - title: B.Tech in Electrical Engineering
-      institution: Birsa Institute of Technology, India
-      year: 2013 – 2017
-      description:
-        - "GPA: 8.03/10."
-
-- title: Research & Professional Experience
+  - title: Ph.D. in Computer Science
+    institution: Örebro University & WASP, Sweden
+    year: 2021 – 2025
+    description:
+    - 'Thesis: Neurosymbolic Decision-Making with Large Language Models. Supervisors: Luc De Raedt, Pedro Zuidberg Dos Martires.'
+    - Fully funded by WASP (Wallenberg AI, Autonomous Systems & Software Program), Sweden's largest research programme.
+  - title: M.Tech in Artificial Intelligence
+    institution: Indian Institute of Science (IISc) Bangalore
+    year: 2017 – 2019
+    description:
+    - Ranked India's No. 1 university for ten consecutive years (<a href="https://www.nirfindia.org/Rankings/2025/UniversityRanking.html">Government of India, NIRF</a>).
+    - 'Thesis: Active learning in sequence tagging. Supervisor: Ambedkar Dukkipati. GPA: 8.10/10.'
+  - title: B.Tech in Electrical Engineering
+    institution: Birsa Institute of Technology, Sindri, India
+    year: 2013 – 2017
+    description:
+    - 'GPA: 8.03/10.'
+- title: Research Experience
   type: time_table
   contents:
-    - title: Research Scientist, Postdoctoral Researcher
-      institution: FAIR, Meta Superintelligence Labs, London, UK
-      year: Jul 2025 – Present
-      description:
-        - "<b>AIRA<sub>3</sub> (Kaggle Gold Medal):</b> Co-first author of an autonomous research agent that fine-tuned a 30B reasoning model end-to-end with no human in the loop, placing 8th of ~4,000 teams in NVIDIA's live Nemotron challenge — the first Kaggle gold medal won by an autonomous system. It also reached gold-level performance in another Kaggle competition translating 4,000-year-old Akkadian clay tablets into English, showing it can generalize across domains. <a href=\"https://x.com/AIatMeta/status/2096271545589190927\">[announcement]</a>"
-        - "<b>AIRA<sub>2</sub> (NeurIPS 2026):</b> Co-first author; identified the bottlenecks limiting AI research agents on MLE-bench and removed them by scaling agents across many GPUs. <a href=\"https://arxiv.org/abs/2603.26499\">[pdf]</a>"
-        - "<b>AgentBox (FAIR Engineering Award):</b> Built the execution infrastructure for running autonomous agents at scale across MSL, the backbone of multi-GPU AIRA experiments."
-        - "<b>Production Impact:</b> Applied research agents to production GPU and accelerator kernel generation: 1.25–17× speedups on recommendation and LLM models, 27% lower kernel latency (internal benchmark), weeks-to-hours development."
-        - "<b>Data Collection, Annotation & Vendor Management:</b> Led large-scale data collection and preference annotation with external vendors, used for post-training of models and LLM judges to improve the long-horizon ideation, planning, and judging abilities of AIRA<sub>2</sub>."
-
-    - title: Research Scientist Intern
-      institution: FAIR (Meta AI), London, UK
-      year: Aug 2024 – Feb 2025
-      description:
-        - "<b>AIRA<sub>1</sub> (NeurIPS 2025 Spotlight):</b> Developed research agents for MLE-bench, studying search policies, exploration, and generalization; open-sourced <b>aira-dojo</b>. <a href=\"https://arxiv.org/abs/2507.02554\">[pdf]</a> <a href=\"https://github.com/facebookresearch/aira-dojo\">[code]</a>"
-        - "<b>SAM 3 (ICLR 2026):</b> Owned the compositional concepts effort, leading large-scale data collection and building the evaluation for segmenting concepts with attributes and relations. <a href=\"https://arxiv.org/pdf/2511.16719v1\">[pdf]</a> <a href=\"https://github.com/facebookresearch/sam3\">[code]</a>"
-
-    - title: Research Scientist Intern
-      institution: Meta Reality Labs Research, Redmond, USA
-      year: Jul 2022 – Dec 2022
-      description:
-        - "<b>EgoTV (ICCV 2023):</b> First author; built a benchmark for verifying compositional multi-step tasks from natural-language descriptions in egocentric video, and proposed a neuro-symbolic grounding model for it. <a href=\"https://rishihazra.github.io/EgoTV/\">[web]</a> <a href=\"https://arxiv.org/pdf/2303.16975.pdf\">[pdf]</a> <a href=\"https://github.com/facebookresearch/EgoTV\">[code]</a>"
-
-    - title: Data Scientist
-      institution: Amazon Alexa-AI, Bangalore, India
-      year: Apr 2020 – Sep 2020
-      description:
-        - "<b>Alexa Metrics:</b> Led an investigation into why offline evaluation metrics failed to predict live Natural Language Understanding error rates in production, and designed a better offline metric that tracks live errors, raising offline–online correlation across 4 locales and 2 device profiles over the last 10 model releases."
-
-    - title: Research Associate
-      institution: Statistics & Machine Learning Group, IISc Bangalore
-      year: Jun 2019 – Mar 2020
-      description:
-        - "<b>Networked MARL (AAMAS 2020):</b> Co-first author; developed networked reinforcement learning agents that learn an emergent language to coordinate traffic signal control, and analysed how the language is grounded. <a href=\"https://arxiv.org/pdf/2004.02780.pdf\">[pdf]</a>"
-
-
-- title: Honors & Awards
+  - title: Research Scientist, Postdoctoral Researcher
+    institution: FAIR, Meta Superintelligence Labs, London, UK
+    year: Jul 2025 – Present
+    description:
+    - <b>AIRA<sub>3</sub> (Kaggle gold medal, publicly announced by Meta AI):</b> Core contributor; studied how long-running autonomous research agents scale with compute and open-endedness, share findings through a shared research forum and compound knowledge over time. The resulting system fine-tuned a 30-billion-parameter reasoning model end-to-end with no human in the loop, placing 8th of ~4,000 teams in NVIDIA's live Nemotron challenge. The same system reached gold-level performance in a second competition, translating 4,000-year-old Akkadian clay tablets into English and reduced latency on production GPU kernels by 27%. <a href="https://x.com/AIatMeta/status/2096271545589190927">[announcement]</a>
+    - '<b>AIRA<sub>2</sub> (NeurIPS 2026):</b> Co-first author; introduced an asynchronous multi-GPU worker pool, a Hidden Consistent Evaluation protocol and interactive ReAct agents to overcome three bottlenecks in AI research agents: limited throughput, overfitting from validation-based selection and fixed, single-turn LLM operators. Showed that the apparent overfitting arose from evaluation noise and that performance follows a predictable scaling law; separately analysed ideation diversity using Quality-Diversity algorithms. New state of the art on MLE-bench-30; above the human state of the art on 6 of 20 AIRS-Bench tasks; featured in Forbes. <a href="https://arxiv.org/abs/2603.26499">[pdf]</a>'
+    - <b>Infrastructure for Large-Scale Agent Research (FAIR Engineering Award, 2025):</b> Built the execution infrastructure that enabled the large-scale, multi-GPU agent experiments and scaling studies behind AIRA<sub>2</sub> and AIRA<sub>3</sub>; open-sourced as <b>AgentBox</b>. <a href="https://github.com/facebookresearch/agentbox">[code]</a>
+    - '<b>Training Data for Long-Horizon Research Agents:</b> Led large-scale collection of agent trajectories on long-horizon machine learning tasks (MLE-bench) and their preference annotation with external vendors, used to post-train LLMs to strengthen the long-horizon research capabilities of AIRA<sub>2</sub>: generating research ideas, planning experiments and judging research outcomes.'
+  - title: Research Scientist Intern
+    institution: FAIR, Meta AI, London, UK
+    year: Aug 2024 – Feb 2025
+    description:
+    - <b>AIRA<sub>1</sub> (NeurIPS 2025 Spotlight):</b> Contributor (team founded during my internship); formalised AI research agents as search policies over candidate solutions, and contributed to the comparison of search policies, which showed that performance depends on the interplay between search policy and operator design; the evolutionary search agent builds on my doctoral work, REvolve. State of the art on MLE-bench Lite; open-sourced <b>aira-dojo</b>, the best-performing open-source agent on MLE-bench. <a href="https://arxiv.org/abs/2507.02554">[pdf]</a> <a href="https://github.com/facebookresearch/aira-dojo">[code]</a>
+    - '<b>SAM 3 (ICLR 2026):</b> Meta''s open-source foundation model for promptable concept segmentation in images and video, which doubles the accuracy of existing systems. Led the compositional reasoning effort: large-scale data collection and the evaluation for segmenting concepts with attributes and relations. <a href="https://arxiv.org/pdf/2511.16719v1">[pdf]</a> <a href="https://github.com/facebookresearch/sam3">[code]</a>'
+  - title: Research Scientist Intern
+    institution: Meta Reality Labs Research, Redmond, USA
+    year: Jul 2022 – Dec 2022
+    description:
+    - <b>EgoTV (ICCV 2023):</b> First author; built a benchmark for verifying compositional multi-step tasks from natural-language descriptions in egocentric video, and proposed a neuro-symbolic grounding model for it. <a href="https://rishihazra.github.io/EgoTV/">[web]</a> <a href="https://arxiv.org/pdf/2303.16975.pdf">[pdf]</a> <a href="https://github.com/facebookresearch/EgoTV">[code]</a>
+  - title: Data Scientist
+    institution: Amazon Alexa-AI, Bangalore, India
+    year: Apr 2020 – Sep 2020
+    description:
+    - <b>Alexa Metrics:</b> Designed an offline evaluation metric that predicts live Natural Language Understanding error rates in production, raising offline–online correlation across 4 locales and 2 device profiles over 10 model releases.
+  - title: Research Associate
+    institution: Statistics & Machine Learning Group, Indian Institute of Science (IISc) Bangalore
+    year: Jun 2019 – Mar 2020
+    description:
+    - <b>Networked MARL (AAMAS 2020):</b> Co-first author; developed networked reinforcement learning agents that learn an emergent language to coordinate traffic signal control, and analysed how the language is grounded. <a href="https://arxiv.org/pdf/2004.02780.pdf">[pdf]</a>
+    - <b>Active<sup>2</sup> Learning (NAACL-HLT 2021):</b> First author; developed an active learning method that removes redundant queries in natural language sequence tagging, reducing annotation cost. <a href="https://www.aclweb.org/anthology/2021.naacl-main.159.pdf">[pdf]</a> <a href="https://github.com/parag1604/A2L">[code]</a>
+- title: Honours & Awards
   type: list
   contents:
-    - "<b>First Gold Medal in a Live Kaggle Competition achieved by an Autonomous System</b> (2026)<br>NVIDIA – Nemotron Model Reasoning Challenge (8th / ~4,000 teams, AIRA<sub>3</sub>)"
-    - "<b>Featured in Forbes</b>, AIRA<sub>2</sub>: Breaking Bottlenecks in AI Research Agents <a href=\"https://www.forbes.com/sites/jonmarkman/2026/04/01/aira_2-breaking-bottlenecks-in-ai-research-agents/\">[article]</a> (2026)"
-    - "<b>FAIR Engineering Award</b>, AgentBox – infrastructure for scaling autonomous research agents (2025)"
-    - "<b>Nominee, WASP Best Thesis Award</b> (annual, Sweden-wide; winner announced Jan 2027) (2026)"
-    - "<b>Spotlight Presentation</b>, NeurIPS 2025 (AIRA<sub>1</sub>) (2025)"
-    - "<b>Top Reviewer</b>, NeurIPS 2022 and NeurIPS 2024 (top 8%)"
-    - "<b>Best Project Award</b>, B.Tech thesis (2017)"
-    - "<b>GATE 2017</b>, Graduate Aptitude Test in Engineering – top 0.1%<br>India's national exam for postgraduate engineering admissions"
-
+  - <b>Gold Medal, NVIDIA Nemotron Model Reasoning Challenge</b> (Kaggle), won by AIRA<sub>3</sub> (2026)<br>8th of ~4,000 teams; core contributor <a href="https://x.com/AIatMeta/status/2096271545589190927">[announcement]</a>
+  - '<b>Featured in Forbes</b>, AIRA<sub>2</sub>: Breaking Bottlenecks in AI Research Agents <a href="https://www.forbes.com/sites/jonmarkman/2026/04/01/aira_2-breaking-bottlenecks-in-ai-research-agents/">[article]</a> (2026)'
+  - <b>FAIR Engineering Award</b>, AgentBox – infrastructure for scaling autonomous research agents <a href="https://github.com/facebookresearch/agentbox">[code]</a> (2025)
+  - <b>Nominee, WASP Best Thesis Award</b> (annual, Sweden-wide; winner announced Dec 2026) (2026)
+  - <b>Spotlight Presentation</b>, NeurIPS 2025 (AIRA<sub>1</sub>) (2025)
+  - <b>Top Reviewer</b>, NeurIPS 2022 and NeurIPS 2024 (top 8%)
+  - <b>Best Project Award</b>, B.Tech thesis (2017)
+  - <b>GATE 2017</b>, Graduate Aptitude Test in Engineering – top 0.1%<br>India's national exam for postgraduate engineering admissions
 - title: Selected Publications
   type: list
   contents:
-    - '<b>AIRA<sub>3</sub>: Autonomous AI Research Agents in Live Competition</b><br>M Josifoski*, K Hambardzumyan*, E Toledo*, <u>R Hazra*</u>, N Baldwin*, M Kuchnik* (*: equal contribution)<br><i>Live Kaggle Gold Medal, 2026</i> <a href="https://x.com/AIatMeta/status/2096271545589190927">[announcement]</a>'
-
-    - '<b>AIRA<sub>2</sub>: Overcoming Bottlenecks in AI Research Agents</b><br>K Hambardzumyan*, N Baldwin*, E Toledo*, <u>R Hazra*</u>, M Kuchnik*, M Josifoski* et al. (*: equal contribution)<br><i>NeurIPS 2026</i> <a href="https://arxiv.org/pdf/2603.26499">[pdf]</a>'
-
-    - '<b>AI Research Preference Models</b><br>TS Foster*, B Al Omari*, T Fu*, T Mann, C Domond et al.<br><i>Preprint 2026</i> <a href="https://arxiv.org/abs/2608.13940">[pdf]</a>'
-
-    - '<b>Training AI Co-Scientists Using Rubric Rewards</b><br>S Goel, <u>R Hazra</u>, D Jayalath, T Willi, P Jain, WF Shen, I Leontiadis, F Barbieri, Y Bachrach, J Geiping, C Whitehouse<br><i>ICML 2026</i> <a href="https://openreview.net/pdf?id=bTySLCPXHO">[pdf]</a> <a href="https://huggingface.co/datasets/facebook/research-plan-gen">[dataset]</a>'
-
-    - '<b>COvolve: Adversarial Co-Evolution of Large-Language-Model-Generated Policies and Environments via Two-Player Zero-Sum Game</b><br>A Sygkounas, <u>R Hazra</u>, A Persson, PZD Martires, A Loutfi<br><i>GECCO 2026</i> <a href="https://arxiv.org/pdf/2603.28386">[pdf]</a>'
-
-    - '<b>SAM 3: Segment Anything with Concepts</b><br>N Carion et al.<br><i>ICLR 2026</i> <a href="https://arxiv.org/pdf/2511.16719v1">[pdf]</a> <a href="https://github.com/facebookresearch/sam3">[code]</a> <a href="https://ai.meta.com/research/sam3/">[website]</a>'
-
-    - '<b>AI Research Agents for ML: Search, Exploration, and Generalization in MLE-bench</b><br>E Toledo, K Hambardzumyan, M Josifoski, <u>R Hazra</u> et al.<br><i>NeurIPS 2025</i> (Spotlight) <a href="https://arxiv.org/abs/2507.02554">[pdf]</a> <a href="https://github.com/facebookresearch/aira-dojo">[code]</a>'
-
-    - '<b>Combining Code Generating Large Language Models and Self-Play to Iteratively Refine Strategies in Games</b><br>Y Bachrach, E Toledo, K Hambardzumyan, D Magka et al., <u>R Hazra</u><br><i>IJCAI 2025</i> <a href="https://www.ijcai.org/proceedings/2025/1249.pdf">[pdf]</a>'
-
-    - '<b>LexiCon: Planning under Temporal Constraints in Natural Language</b><br>P Mantenoglou, <u>R Hazra</u>, PZD Martires, L De Raedt<br><i>NeurIPS 2025</i> (DB Track) <a href="https://openreview.net/pdf?id=wxFfPVPtdy">[pdf]</a> <a href="https://github.com/periklismant/lexicon_neurips">[code]</a>'
-
-    - '<b>Have Large Language Models Learned to Reason? A Characterization via 3-SAT</b><br><u>R Hazra</u>, G Venturato, PZD Martires, L De Raedt<br><i>COLM 2025</i> <a href="https://openreview.net/pdf?id=MPTlWIVSMU">[pdf]</a> <a href="https://github.com/RishiHazra/Revolve/tree/main">[code]</a>'
-
-    - '<b>REvolve: Reward Evolution with Large Language Models using Human Feedback</b><br><u>R Hazra*</u>, A Sygkounas*, A Persson, A Loutfi, PZD Martires<br><i>ICLR 2025</i> <a href="https://rishihazra.github.io/REvolve/">[web]</a> <a href="https://arxiv.org/pdf/2406.01309">[pdf]</a> <a href="https://github.com/RishiHazra/Revolve/tree/main">[code]</a>'
-
-    - '<b>SayCanPay: Heuristic Planning with LLMs using Learnable Domain Knowledge</b><br><u>R Hazra</u>, PZD Martires, L De Raedt<br><i>AAAI 2024</i> <a href="https://rishihazra.github.io/SayCanPay/">[web]</a> <a href="https://arxiv.org/pdf/2308.12682.pdf">[pdf]</a> <a href="https://github.com/RishiHazra/saycanpay">[code]</a>'
-
-    - '<b>EgoTV: Egocentric Task Verification from Natural Language Task Descriptions</b><br><u>R Hazra</u>, B Chen, A Rai, N Kamra, R Desai<br><i>ICCV 2023</i> <a href="https://rishihazra.github.io/EgoTV/">[web]</a> <a href="https://arxiv.org/pdf/2303.16975.pdf">[pdf]</a> <a href="https://github.com/facebookresearch/EgoTV">[code]</a>'
-
-    - '<b>Deep Explainable Relational Reinforcement Learning: A Neuro-Symbolic Approach</b><br><u>R Hazra</u>, L De Raedt<br><i>ECML PKDD 2023</i> <a href="https://arxiv.org/pdf/2304.08349.pdf">[pdf]</a>'
-
-    - '<b>Active<sup>2</sup> Learning: Reducing Redundancies in Active Learning for Sequence Tagging</b><br><u>R Hazra</u>, P Dutta, S Gupta, MA Qaathir, A Dukkipati<br><i>NAACL-HLT 2021</i> <a href="https://www.aclweb.org/anthology/2021.naacl-main.159.pdf">[pdf]</a> <a href="https://github.com/parag1604/A2L">[code]</a>'
-
-    - '<b>Networked Multi-Agent Reinforcement Learning with Emergent Communication</b><br>S Gupta*, <u>R Hazra*</u>, A Dukkipati<br><i>AAMAS 2020</i> <a href="https://arxiv.org/pdf/2004.02780.pdf">[pdf]</a>'
-
-    - '<b>Workshop:</b> <b>LLM-Driven Adaptability or Pre-programmed Efficiency? A Comparative Study for Short Interactions</b><br>T Schreiter*, JV Ruppel*, <u>R Hazra</u>, A Rudenko, M Magnusson, AJ Lilienthal<br><i>HRI 2025</i> (Late-Breaking Report) <a href="https://arxiv.org/pdf/2501.12128">[pdf]</a>'
-
-    - '<b>Workshop:</b> <b>Bidirectional Intent Communication: A Role for Large Foundation Models</b><br>T Schreiter*, <u>R Hazra*</u>, J Ruppel, A Rudenko<br><i>LLMs in the RO-MAN Age @ IEEE RO-MAN 2024</i> <a href="https://arxiv.org/abs/2408.10589">[pdf]</a>'
-
-    - '<b>Workshop:</b> <b>Intrinsically Motivated Compositional Language Emergence</b><br><u>R Hazra</u>, S Dixit, S Sen<br><i>ViGIL @ NAACL 2021</i> <a href="https://arxiv.org/pdf/2012.05011.pdf">[pdf]</a>'
-
-    - '<b>Workshop:</b> <b>gComm: An Environment for Investigating Generalization in Grounded Language Acquisition</b><br><u>R Hazra*</u>, S Dixit*<br><i>ViGIL @ NAACL 2021</i> <a href="https://vigilworkshop.github.io/static/papers-2021/16.pdf">[pdf]</a>'
-
-    - '<span style="color: #64748B;">* Equal contribution.</span>'
-
+  - '<span style="color: #047857;"><b>First and co-first author</b></span>'
+  - '<b>AIRA<sub>2</sub>: Overcoming Bottlenecks in AI Research Agents</b><br>K Hambardzumyan*, N Baldwin*, E Toledo*, <u>R Hazra*</u>, M Kuchnik*, M Josifoski* et al. (*: equal contribution)<br><i>NeurIPS 2026</i> <a href="https://arxiv.org/pdf/2603.26499">[pdf]</a>'
+  - '<b>REvolve: Reward Evolution with Large Language Models using Human Feedback</b><br><u>R Hazra*</u>, A Sygkounas*, A Persson, A Loutfi, PZD Martires<br><i>ICLR 2025</i> <a href="https://rishihazra.github.io/REvolve/">[web]</a> <a href="https://arxiv.org/pdf/2406.01309">[pdf]</a> <a href="https://github.com/RishiHazra/Revolve/tree/main">[code]</a>'
+  - <b>Have Large Language Models Learned to Reason? A Characterization via 3-SAT</b><br><u>R Hazra</u>, G Venturato, PZD Martires, L De Raedt<br><i>COLM 2025</i> <a href="https://openreview.net/pdf?id=MPTlWIVSMU">[pdf]</a> <a href="https://github.com/RishiHazra/LLM-SAT">[code]</a>
+  - '<b>SayCanPay: Heuristic Planning with LLMs using Learnable Domain Knowledge</b><br><u>R Hazra</u>, PZD Martires, L De Raedt<br><i>AAAI 2024</i> <a href="https://rishihazra.github.io/SayCanPay/">[web]</a> <a href="https://arxiv.org/pdf/2308.12682.pdf">[pdf]</a> <a href="https://github.com/RishiHazra/saycanpay">[code]</a>'
+  - '<b>EgoTV: Egocentric Task Verification from Natural Language Task Descriptions</b><br><u>R Hazra</u>, B Chen, A Rai, N Kamra, R Desai<br><i>ICCV 2023</i> <a href="https://rishihazra.github.io/EgoTV/">[web]</a> <a href="https://arxiv.org/pdf/2303.16975.pdf">[pdf]</a> <a href="https://github.com/facebookresearch/EgoTV">[code]</a>'
+  - '<b>Deep Explainable Relational Reinforcement Learning: A Neuro-Symbolic Approach</b><br><u>R Hazra</u>, L De Raedt<br><i>ECML PKDD 2023</i> <a href="https://arxiv.org/pdf/2304.08349.pdf">[pdf]</a>'
+  - '<b>Active<sup>2</sup> Learning: Reducing Redundancies in Active Learning for Sequence Tagging</b><br><u>R Hazra</u>, P Dutta, S Gupta, MA Qaathir, A Dukkipati<br><i>NAACL-HLT 2021</i> <a href="https://www.aclweb.org/anthology/2021.naacl-main.159.pdf">[pdf]</a> <a href="https://github.com/parag1604/A2L">[code]</a>'
+  - <b>Networked Multi-Agent Reinforcement Learning with Emergent Communication</b><br>S Gupta*, <u>R Hazra*</u>, A Dukkipati<br><i>AAMAS 2020</i> <a href="https://arxiv.org/pdf/2004.02780.pdf">[pdf]</a>
+  - '<span style="color: #047857;"><b>Other publications</b></span>'
+  - <b>Training AI Co-Scientists Using Rubric Rewards</b><br>S Goel, <u>R Hazra</u>, D Jayalath, T Willi, P Jain, WF Shen, I Leontiadis, F Barbieri, Y Bachrach, J Geiping, C Whitehouse<br><i>ICML 2026</i> <a href="https://openreview.net/pdf?id=bTySLCPXHO">[pdf]</a> <a href="https://huggingface.co/datasets/facebook/research-plan-gen">[dataset]</a>
+  - '<b>AI Research Agents for ML: Search, Exploration, and Generalization in MLE-bench</b><br>E Toledo, K Hambardzumyan, M Josifoski, <u>R Hazra</u> et al.<br><i>NeurIPS 2025</i> (Spotlight) <a href="https://arxiv.org/abs/2507.02554">[pdf]</a> <a href="https://github.com/facebookresearch/aira-dojo">[code]</a>'
+  - '<b>SAM 3: Segment Anything with Concepts</b><br>N Carion et al.<br><i>ICLR 2026</i> <a href="https://arxiv.org/pdf/2511.16719v1">[pdf]</a> <a href="https://github.com/facebookresearch/sam3">[code]</a> <a href="https://ai.meta.com/research/sam3/">[website]</a>'
+  - <b>What Does It Take to Be a Good AI Research Agent? Studying the Role of Ideation Diversity</b><br>A Audran-Reiss, J Armengol-Estapé, K Hambardzumyan, A Budhiraja, M Josifoski, E Toledo, <u>R Hazra</u> et al.<br><i>Preprint 2025</i> <a href="https://arxiv.org/abs/2511.15593">[pdf]</a>
+  - '<b>COvolve: Adversarial Co-Evolution of Large-Language-Model-Generated Policies and Environments via Two-Player Zero-Sum Game</b><br>A Sygkounas, <u>R Hazra</u>, A Persson, PZD Martires, A Loutfi<br><i>GECCO 2026</i> <a href="https://arxiv.org/pdf/2603.28386">[pdf]</a>'
+  - '<b>LexiCon: Planning under Temporal Constraints in Natural Language</b><br>P Mantenoglou, <u>R Hazra</u>, PZD Martires, L De Raedt<br><i>NeurIPS 2025</i> (DB Track) <a href="https://openreview.net/pdf?id=wxFfPVPtdy">[pdf]</a> <a href="https://github.com/periklismant/lexicon_neurips">[code]</a>'
+  - <b>AI Research Preference Models</b><br>TS Foster*, B Al Omari*, T Fu*, T Mann, C Domond et al.<br><i>Preprint 2026</i> <a href="https://arxiv.org/abs/2608.13940">[pdf]</a>
+  - <b>Combining Code Generating Large Language Models and Self-Play to Iteratively Refine Strategies in Games</b><br>Y Bachrach, E Toledo, K Hambardzumyan, D Magka et al., <u>R Hazra</u><br><i>IJCAI 2025</i> <a href="https://www.ijcai.org/proceedings/2025/1249.pdf">[pdf]</a>
+  - '<span style="color: #047857;"><b>Workshop papers</b></span>'
+  - <b>LLM-Driven Adaptability or Pre-programmed Efficiency? A Comparative Study for Short Interactions</b><br>T Schreiter*, JV Ruppel*, <u>R Hazra</u>, A Rudenko, M Magnusson, AJ Lilienthal<br><i>HRI 2025</i> (Late-Breaking Report) <a href="https://arxiv.org/pdf/2501.12128">[pdf]</a>
+  - '<b>Bidirectional Intent Communication: A Role for Large Foundation Models</b><br>T Schreiter*, <u>R Hazra*</u>, J Ruppel, A Rudenko<br><i>LLMs in the RO-MAN Age @ IEEE RO-MAN 2024</i> <a href="https://arxiv.org/abs/2408.10589">[pdf]</a>'
+  - <b>Intrinsically Motivated Compositional Language Emergence</b><br><u>R Hazra</u>, S Dixit, S Sen<br><i>ViGIL @ NAACL 2021</i> <a href="https://arxiv.org/pdf/2012.05011.pdf">[pdf]</a>
+  - '<b>gComm: An Environment for Investigating Generalization in Grounded Language Acquisition</b><br><u>R Hazra*</u>, S Dixit*<br><i>ViGIL @ NAACL 2021</i> <a href="https://vigilworkshop.github.io/static/papers-2021/16.pdf">[pdf]</a>'
+  - '<span style="color: #64748B;">* Equal contribution.</span>'
+- title: Talks
+  type: list
+  contents:
+  - <b>A Computational Theory Perspective on Reasoning</b> – invited talks <a href="https://drive.google.com/file/d/1VBbR58PpwZxGzHX4oekuTLqXttsPl_Fs/view?usp=sharing">[slides]</a> (2025)<br>Spring Workshop on Mining and Learning (SMiLe 2025) | University of Trento | UCSB NLP Group
+  - '<b>SayCanPay: Planning with LLMs</b> – invited talk, Workshop on LLMs and Reasoning <a href="https://tailor-network.eu/events/workshop-on-the-integration-of-large-language-models-and-reasoning-april-19th-1300-1700-cet/">[event]</a> (Apr 2024)<br>TAILOR – Foundations of Trustworthy AI: Integrating Learning, Optimization and Reasoning'
+  - <b>Planning & Robotics with LLMs</b> – invited talk, Bosch Robotics Seminar <a href="https://docs.google.com/presentation/d/19LzeK6ovSO2f-Q98VhaO6qdNBZadTYfenYFjaZM-l_w/edit?usp=sharing">[slides]</a> (Mar 2024)
+  - '<b>EgoTV: Egocentric Task Verification</b> – invited talk, Embodied AI Seminar, Meta AI (FAIR) (May 2023)'
+  - <b>A (Large) Language Model is All You Need</b> – position talk, AASS, Örebro University (Feb 2023)
 - title: Mentorship
   type: time_table
   contents:
-    - title: Master Thesis Supervision
-      institution: Jens V Rüppel, TU Chemnitz
-      year: 2024 – 2025
-      description:
-        - "Co-supervisor: Tim Schreiter"
-
+  - title: Master Thesis Co-supervision
+    institution: TU Chemnitz
+    year: 2024 – 2025
+    description:
+    - Jens V Rüppel, with Tim Schreiter
 - title: Academic Service
   type: list
   contents:
-    - "Session Chair: AAMAS 2022"
-    - "Program Committee: NeurIPS 2022–26 | ICML 2023–25 | ICLR 2024–25 | KR 2024 | EACL 2023 | TMLR"
+  - 'Session Chair: AAMAS 2022'
+  - 'Programme Committee: NeurIPS 2022–2026 | ICML 2023–2025 | ICLR 2024–2025 | KR 2024 | EACL 2023 | TMLR'
